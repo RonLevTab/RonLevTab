@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RonLevTab profile images</title>
+<!--
+  Source for every image in ../assets, in the ronlevtab.com style (light only).
+  Each element with data-out is one image in ../assets/<data-out>.png, captured at 2x.
+  To change copy, add a project or a milestone, edit DATA and capture it again.
+  Tokens from ronlevtab.com: ice #f7fafb page, ink #090a0b, cyan #02d2e3 accent,
+  Oswald for display, Space Grotesk uppercase for everything else, corner brackets,
+  faint contour lines, and the clean portrait cut-out from the site.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+  :root {
+    --ice-50: #f7fafb; --ice-100: #ebeef1; --ice-200: #dfe5e9; --ink: #090a0b;
+    --ink-35: rgb(9 10 11 / .35); --ink-60: rgb(9 10 11 / .6); --cyan: #02d2e3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: transparent; }
+  body { font-family: "Space Grotesk", system-ui, sans-serif; color: var(--ink); padding: 40px; display: grid; gap: 40px; justify-content: start; }
+
+  .frame { position: relative; overflow: hidden; isolation: isolate; background: var(--ice-50); }
+  .contours { position: absolute; inset: 0; z-index: -1; }
+  .eyebrow { font-size: 17px; font-weight: 500; text-transform: uppercase; letter-spacing: -0.02em; color: var(--ink-35); }
+  .cyan { color: var(--cyan); }
+  .display { font-family: Oswald, Impact, sans-serif; font-weight: 600; text-transform: uppercase; line-height: .9; letter-spacing: -0.01em; }
+  .sq { display: inline-block; width: .17em; height: .17em; background: var(--cyan); margin-left: .05em; vertical-align: baseline; }
+  .sq.mid { margin: 0 .05em 0 .05em; }
+
+  /* corner brackets */
+  .br { position: relative; }
+  .br > i { position: absolute; width: 14px; height: 14px; border: 0 solid var(--ink); }
+  .br > i:nth-of-type(1) { top: 0; left: 0; border-top-width: 1.5px; border-left-width: 1.5px; }
+  .br > i:nth-of-type(2) { top: 0; right: 0; border-top-width: 1.5px; border-right-width: 1.5px; }
+  .br > i:nth-of-type(3) { bottom: 0; left: 0; border-bottom-width: 1.5px; border-left-width: 1.5px; }
+  .br > i:nth-of-type(4) { bottom: 0; right: 0; border-bottom-width: 1.5px; border-right-width: 1.5px; }
+
+  .btn { display: inline-flex; align-items: center; gap: 22px; background: var(--ink); color: var(--cyan); border: 1.5px solid var(--cyan);
+    text-transform: uppercase; letter-spacing: -0.02em; font-weight: 500; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%); }
+
+  /* ---------- banner 1280 x 460 ---------- */
+  .banner { width: 1280px; height: 460px; }
+  .banner .left { position: absolute; left: 56px; top: 50%; transform: translateY(-50%); }
+  .banner h1 { font-size: 108px; }
+  .banner .meta { list-style: none; margin-top: 30px; display: grid; gap: 10px; }
+  .banner .meta li { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 500; text-transform: uppercase; letter-spacing: -0.04em; }
+  .banner .meta .ic { width: 20px; display: inline-flex; justify-content: center; }
+  .banner .meta .ic img { display: block; }
+  .banner .meta .ic .dot { width: 11px; height: 11px; background: var(--cyan); }
+  .banner .portrait { position: absolute; left: 552px; top: 40px; }
+  .banner .right { position: absolute; left: 968px; top: 50%; transform: translateY(-50%); width: 270px; display: grid; gap: 24px; }
+  .panel { padding: 22px 24px 20px; }
+  .panel .eyebrow { font-weight: 600; margin-bottom: 12px; }
+  .panel .item { display: grid; margin-top: 8px; }
+  .panel .item b { font-size: 21px; font-weight: 700; text-transform: uppercase; letter-spacing: -0.03em; }
+  .panel .item span { font-size: 17px; text-transform: uppercase; letter-spacing: -0.03em; color: var(--ink-60); }
+
+  /* ---------- project card 1000 x 560 ---------- */
+  .card { width: 1000px; height: 560px; }
+  .card .inner { position: absolute; inset: 26px; padding: 46px 50px 46px; display: flex; flex-direction: column; }
+  .card .eyebrow { font-size: 24px; font-weight: 600; letter-spacing: .06em; }
+  .card h2 { font-size: 120px; margin-top: 18px; }
+  .card p { font-size: 31px; font-weight: 500; line-height: 1.22; text-transform: uppercase; letter-spacing: -0.04em; margin-top: 22px; max-width: 860px; }
+  .card .btn { margin-top: auto; align-self: flex-start; font-size: 27px; padding: 16px 28px; }
+  .card .logo { position: absolute; top: 42px; right: 46px; width: 104px; height: 104px; }
+  .card .logo.petaron { background: #C7F23C; border-radius: 28px; display: grid; place-items: center; }  /* Petaron's LogoMark: the mark in ink on a lime tile */
+  .card .logo.petaron { overflow: hidden; position: absolute; }
+  .card .logo.petaron img { position: absolute; left: 50%; top: 50%; width: 132%; height: 132%; transform: translate(-50%, -50%); filter: brightness(0); }
+  .card .logo.orli { border-radius: 26px; overflow: hidden; box-shadow: 0 0 0 1.5px rgb(9 10 11 / .08); }  /* Orli's own app icon */
+  .card .logo.orli img { width: 100%; height: 100%; display: block; }
+
+  /* ---------- experience 1280 x 300 ---------- */
+  .track { width: 1280px; height: 300px; }
+  .track h2 { position: absolute; left: 56px; top: 40px; font-size: 66px; }
+  .track .rail { position: absolute; left: 56px; right: 56px; top: 196px; height: 1.5px; background: rgb(9 10 11 / .18); }
+  .track .node { position: absolute; top: 196px; transform: translateX(-50%); width: 230px; text-align: center; }
+  .track .node .date { position: absolute; bottom: 22px; left: 0; right: 0; font-family: Oswald, Impact, sans-serif; font-weight: 500; font-size: 34px; text-transform: uppercase; letter-spacing: -0.02em; line-height: 1; }
+  .track .node .mark { position: absolute; left: 50%; top: 0; width: 20px; height: 20px; transform: translate(-50%, -50%); background: var(--ice-50); border: 2px solid var(--ink); }
+  .track .node.won .mark { background: var(--cyan); border-color: var(--cyan); }
+  .track .node.done .mark { background: var(--ink); }
+  .track .node.live .mark { border-color: var(--cyan); box-shadow: 0 0 0 6px rgb(2 210 227 / .22); }
+  .track .node.live .mark::after { content: ""; position: absolute; inset: 3px; background: var(--cyan); }
+  .track .node.live .date { color: var(--cyan); }
+  .track .node .name { position: absolute; top: 26px; left: 0; right: 0; font-size: 21px; font-weight: 700; text-transform: uppercase; letter-spacing: -0.03em; }
+  .track .node .sub { position: absolute; top: 56px; left: 0; right: 0; font-size: 17px; font-weight: 500; text-transform: uppercase; letter-spacing: -0.03em; color: var(--ink-60); }
+
+  /* ---------- avatar 800 x 800 ---------- */
+  .avatar { width: 800px; height: 800px; }
+  .avatar .portrait { position: absolute; left: -118px; top: 64px; }
+</style>
+</head>
+<body>
+<script>
+const DATA = {
+  banner: {
+    name: ["Ron Lev", "Tabuchov"],
+    meta: [
+      ["flag-nl.svg", "Breda, Netherlands"],
+      ["icon-rookie.svg", "Data science & AI, BUas"],
+      ["ron-mark.svg", "Co-founder, Petaron.ai"],
+      [null, "Co-founder, Orli Clinic"],
+    ],
+    now: [["Petaron.ai", "AI order entry agent"], ["Orli Clinic", "AI booking for clinics"]],
+  },
+  cards: [
+    {
+      id: "petaron",
+      logo: "petaron_logo.svg",
+      eyebrow: "Co-founder · 2025 to present",
+      title: ["Petaron", "AI"],          // rendered with a cyan square as the dot
+      text: "An AI agent that turns freight orders from email and PDF into TMS-ready drafts for human approval.",
+      cta: "Visit petaron.ai",
+    },
+    {
+      id: "orli",
+      logo: "orli/apple-touch-icon.png",
+      eyebrow: "Co-founder · AI for clinics",
+      title: ["Orli Clinic"],
+      text: "Patient self-booking for clinics: a booking widget, a staff panel and an AI agent that answers and books from the clinic's own calendar.",
+      cta: "Visit orliclinic.com",
+    },
+  ],
+  track: {
+    rounds: [
+      ["Apr 2024", "Top 6 idea", "BUas", "won"],
+      ["Feb 2026", "Agentic AI", "Awarded", "won"],
+      ["Now", "Petaron.ai + Orli", "Co-founder", "live"],
+    ],
+  },
+};
+
+/* ---------- helpers ---------- */
+const BR = "<i></i><i></i><i></i><i></i>";
+const ARROW = `<svg width="1em" height="1em" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14M12 5l5 5-5 5"/></svg>`;
+const rng = (seed) => () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+
+/** faint closed contour lines, like the site's hero backdrop */
+function contours(w, h, seed, n = 6) {
+  const r = rng(seed);
+  let paths = "";
+  for (let k = 0; k < n; k++) {
+    const cx = w * (r() * 1.2 - 0.1), cy = h * (r() * 1.2 - 0.1), R = Math.max(w, h) * (0.18 + r() * 0.32);
+    const m = 9, pts = [];
+    for (let i = 0; i < m; i++) {
+      const a = (i / m) * Math.PI * 2, rr = R * (0.72 + r() * 0.5);
+      pts.push([cx + Math.cos(a) * rr * 1.25, cy + Math.sin(a) * rr * 0.8]);
+    }
+    const P = (i) => pts[(i + m) % m];
+    let d = `M${P(0)[0].toFixed(1)} ${P(0)[1].toFixed(1)}`;
+    for (let i = 0; i < m; i++) {
+      const [x0, y0] = P(i - 1), [x1, y1] = P(i), [x2, y2] = P(i + 1), [x3, y3] = P(i + 2);
+      d += ` C${(x1 + (x2 - x0) / 6).toFixed(1)} ${(y1 + (y2 - y0) / 6).toFixed(1)} ${(x2 - (x3 - x1) / 6).toFixed(1)} ${(y2 - (y3 - y1) / 6).toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+    }
+    paths += `<path d="${d}Z"/>`;
+  }
+  return `<svg class="contours" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="rgb(9 10 11 / .075)" stroke-width="1.3">${paths}</g></svg>`;
+}
+
+/* ---------- pieces ---------- */
+function banner() {
+  const b = DATA.banner;
+  const meta = b.meta.map(([ic, label]) =>
+    `<li><span class="ic">${ic ? `<img src="src/${ic}" height="${ic === "flag-nl.svg" ? 13 : 17}">` : `<span class="dot"></span>`}</span>${label}</li>`).join("");
+  return `<section class="frame banner" data-out="banner">
+    ${contours(1280, 460, 7)}
+    <div class="left">
+      <h1 class="display">${b.name[0]}<br>${b.name[1]}</h1>
+      <ul class="meta">${meta}</ul>
+    </div>
+    <img class="portrait" src="src/portrait-cutout.png" alt="" style="width:392px">
+    <div class="right">
+      <div class="panel br">${BR}<div class="eyebrow cyan">Now building</div>
+        ${b.now.map(([t, s]) => `<div class="item"><b>${t}</b><span>${s}</span></div>`).join("")}
+      </div>
+    </div>
+  </section>`;
+}
+
+function card(c, i) {
+  const title = c.title.length > 1 ? `${c.title[0]}<i class="sq mid"></i>${c.title[1]}` : `${c.title[0]}<i class="sq"></i>`;
+  return `<section class="frame card" data-out="card-${c.id}">
+    ${contours(1000, 560, 21 + i * 13, 5)}
+    <div class="inner br">${BR}
+      <span class="logo ${c.id}"><img src="src/${c.logo}" alt=""></span>
+      <div class="eyebrow cyan">${c.eyebrow}</div>
+      <h2 class="display">${title}</h2>
+      <p>${c.text}</p>
+      <span class="btn">${c.cta} ${ARROW}</span>
+    </div>
+  </section>`;
+}
+
+function track() {
+  const t = DATA.track, n = t.rounds.length, x0 = 56 + 115, x1 = 1280 - 56 - 115;
+  return `<section class="frame track" data-out="experience">
+    ${contours(1280, 300, 41, 6)}
+    <h2 class="display">Experience<i class="sq"></i></h2>
+    <div class="rail"></div>
+    ${t.rounds.map(([date, name, sub, mark], i) => `<div class="node ${mark}" style="left:${x0 + ((x1 - x0) * i) / (n - 1)}px">
+      <div class="date">${date}</div><span class="mark"></span><div class="name">${name}</div><div class="sub">${sub}</div></div>`).join("")}
+  </section>`;
+}
+
+function avatar() {
+  return `<section class="frame avatar" data-out="avatar">
+    ${contours(800, 800, 5, 5)}
+    <img class="portrait" src="src/portrait-cutout.png" alt="" style="width:1000px">
+  </section>`;
+}
+
+document.body.innerHTML = banner() + DATA.cards.map(card).join("") + track() + avatar();
+
+Promise.all([...document.images].map((i) => i.decode().catch(() => {}))).then(() => { window.__ready = true; });
+</script>
+</body>
+</html>
